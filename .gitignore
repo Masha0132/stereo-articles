@@ -1,0 +1,13 @@
+.env
+*.key
+*.token
+*.docx
+*.pdf
+*.htm
+*.html
+*.keywords.json
+*.keywords.attempt
+references/services.md
+private/
+local/
+__pycache__/
